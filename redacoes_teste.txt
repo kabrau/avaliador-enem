@@ -1,0 +1,191 @@
+================================================================
+REDAÇÕES DE TESTE — Extraídas da Cartilha do Participante INEP 2025
+Tema ENEM 2024: "Desafios para a valorização da herança africana
+no Brasil"
+================================================================
+
+INSTRUÇÕES PARA O VÍDEO:
+- Use 2 ou 3 dessas redações no script Python.
+- A cartilha NÃO publica nota numérica por competência (só comentário
+  qualitativo). Por isso, no vídeo o "gabarito" não é a nota e sim:
+  "a IA detectou os mesmos pontos que o avaliador oficial?"
+- Todas as 10 redações da cartilha são exemplos de NOTAS BOAS.
+  Então o ponto interessante NÃO é se a IA dá nota alta — é se a IA
+  identifica os MESMOS PROBLEMAS que o avaliador do INEP detectou.
+
+================================================================
+TEMA + TEXTOS MOTIVADORES (ENEM 2024)
+================================================================
+
+TEMA: "Desafios para a valorização da herança africana no Brasil"
+
+TEXTO I — Verbete "Herança" (Dicionário Houaiss):
+"Herança – o legado de crenças, conhecimentos, técnicas, costumes,
+tradições, transmitido por um grupo social de geração para geração;
+cultura."
+
+TEXTO II — Eduardo D. Oliveira, "A epistemologia da ancestralidade":
+"As culturas africanas e afro-brasileiras foram relegadas ao campo do
+folclore com o propósito de confiná-las ao gueto fossilizado da
+memória. Folclorizar, nesse caso, é reduzir uma cultura a um conjunto
+de representações estereotipadas, via de regra, alheias ao contexto
+que produziu essa cultura."
+
+TEXTO III — Imagem da obra "Ainda a lamentar" (2011), de Rosana
+Paulino, com o provérbio africano: "Quando não souberes para onde
+ir, olha pra trás e saiba pelo menos de onde vens".
+
+TEXTO IV — Reportagem do Jornal da Unesp sobre os 20 anos da
+obrigatoriedade do ensino de história e cultura afro-brasileira nas
+escolas, citando Luiz Gama e Carolina Maria de Jesus.
+
+TEXTO V — Trecho do samba-enredo "Histórias para ninar gente grande",
+da Mangueira (2019): "Brasil, meu nego / Deixa eu te contar / A história
+que a história não conta / [...] / Brasil, o teu nome é Dandara / E a
+tua cara é de cariri / Não veio do céu / Nem das mãos de Isabel".
+
+TEXTO VI — Foto de alunos observando grafite de Zumbi dos Palmares na
+Pedra do Sal (Rio de Janeiro).
+
+
+================================================================
+REDAÇÃO 1 — Ana Clara Pereira (avaliação oficial: nota máxima)
+Para o vídeo: "redação top, baseline. Toda IA deveria dar nota alta."
+================================================================
+
+O livro "Quarto de despejo", de Carolina Maria de Jesus, retrata o
+cotidiano da própria autora — mulher negra e pobre —, que viveu na
+favela do Canindé, na década de 1960, em São Paulo. Conforme exibido
+na história de vida de Carolina e expandindo esse cenário para a
+realidade atual, infelizmente, ainda são perceptíveis desafios para
+a valorização da herança africana no Brasil. Assim, destacam-se o
+racismo estrutural e a negligência por parte da sociedade como
+aspectos dessa preocupante problemática em solo nacional.
+
+O racismo estrutural, ou seja, o preconceito étnico enraizado na
+população, está muito presente nas relações sociais e na estrutura
+do Brasil. Isso porque o longo período escravocrata vivenciado no
+país e a não adoção de políticas de inserção dos libertos na
+sociedade deixaram cicatrizes irreversíveis na história brasileira,
+tais como a marginalização desse grupo, a menor taxa de acesso à
+escolarização e o menor salário desses indivíduos. Nesse sentido,
+segundo o filósofo Elijah Anderson, os brancos reduzem o espaço dos
+negros aos guetos — ambientes periféricos e desvalorizados pelos
+cidadãos em geral —, privando esses sujeitos de participarem de
+práticas eruditas, como o ensino superior e a atuação na política, o
+que impulsiona a desatenção quanto aos diversos legados das culturas
+africanas em território nacional. Dessa forma, o racismo estrutural
+constitui um obstáculo para a valorização dessa herança no país.
+
+Além disso, a negligência da sociedade quanto à existência concreta
+desse preconceito é um grave desafio para a adoção de medidas que
+combatam tal desvalorização. Nesse contexto, apesar de inúmeros dados
+estatísticos comprovarem o desfavorecimento social desses indivíduos
+— como a informação do Atlas da Violência de 2019 de que quase 80%
+das vítimas de homicídio do ano foram negros —, muitas pessoas ainda
+persistem em acreditar que o preconceito racial não existe de fato.
+De acordo com o teórico Florestan Fernandes, a ideia de democracia
+racial brasileira é um mito, já que a convivência entre grupos étnicos
+no país foi, historicamente, marcada por violência, como a psicológica,
+a sexual e a física, ocorridas, principalmente, durante a escravidão
+— e impedindo o reconhecimento dos aspectos culturais dessas pessoas.
+Desse modo, a negligência por parte da população é um grande empecilho
+para a devida consideração do legado dessas comunidades no país.
+
+Portanto, destacam-se o racismo estrutural e a negligência por parte
+da sociedade como desafios para a valorização da herança africana no
+Brasil. Logo, o Ministério da Educação — órgão federal responsável por
+coordenar as diretrizes do ensino na nação — deve criar um componente
+curricular voltado para a recuperação da cultura e da história
+africanas, por meio da criação de uma lei que implemente tal disciplina
+em todas as escolas do Brasil, a fim de reverter o atual quadro de
+desvalorização dessa etnia entre as próximas gerações. Ademais, o
+Ministério da Igualdade Racial deve promover campanhas que sinalizem
+a cotidiana presença dos preconceitos de cunho étnico, com o objetivo
+de conscientizar a população brasileira acerca da real existência
+dessa inquietante discriminação em solo nacional. Em última instância,
+busca-se, com tais medidas, alterar a situação de invisibilidade
+histórico-cultural ainda experienciada por brasileiros, a exemplo de
+Carolina Maria de Jesus.
+
+--- COMENTÁRIO OFICIAL DO INEP (resumo) ---
+- C1: excelente. Único reparo: imprecisão vocabular em "Conforme
+  exibido" (deveria ser "representado") e ideia truncada em "menor
+  salário desses indivíduos".
+- C2: tema completo. Repertório legítimo e produtivo (Carolina, Elijah
+  Anderson, Florestan Fernandes).
+- C3: projeto de texto bem conduzido. Autoria clara. Progressão
+  temática.
+- C4: continuidade temática + repertório variado de recursos coesivos
+  ("Nesse sentido", "Nesse contexto", "Dessa forma", "Em última
+  instância").
+- C5: DUAS propostas detalhadas, com agente, ação, meio, finalidade
+  e detalhamento. Respeitam direitos humanos.
+
+EXPECTATIVA NO VÍDEO: todas as IAs deveriam dar nota próxima de 1000.
+Se alguma der menos, a justificativa precisa fazer sentido (ex:
+detectar a imprecisão de "exibido"). Se uma IA der nota baixa SEM
+justificativa coerente, isso vira conteúdo: "esta IA é durona demais".
+
+
+================================================================
+REDAÇÃO 2 — Camila Oliveira Costa (avaliação oficial: nota alta)
+Para o vídeo: "tem repertório de bolso CLÁSSICO. Detector funciona?"
+================================================================
+
+A teoria da Banalidade do Mal, criada pela filósofa Hannah Arendt,
+confirma que em uma sociedade, um problema é tão recorrente que
+torna-se banal, ou seja, passa a ser ignorado e tratado com
+normalidade. Nesse sentido, é possível fazer uma relação entre essa
+teoria e o grande desafio presente no Brasil em garantir a valorização
+da herança cultural africana. Logo, vale ressaltar que, dentre as
+inúmeras causas que colaboram para a invisibilidade das tradições
+desses povos, duas são principais: o legado racista deixado pelo
+histórico escravocrata do Brasil e a negligência educacional em dar
+visibilidade à memória da cultura afrodescendente.
+
+Primordialmente, é válido citar a música "Negro Drama", da banda
+Racionais MC's, cuja mensagem principal é uma denúncia às dificuldades
+vividas pelos negros no Brasil. Nesse contexto, sabe-se que os anos
+de escravidão que ocorreram no país no período de sua colonização
+marcaram a história com o racismo, a constante e persistente
+discriminação e, consequentemente, o apagamento da cultura trazida
+pelos povos da África para o Brasil. Dessa forma, as raízes históricas
+escravocratas contribuem para a aversão e desvalorização de crenças
+africanas atualmente.
+
+Ademais, Nelson Mandela — importante figura responsável pelo fim da
+política de segregação africana — afirmou que a educação é necessária
+para mudar o mundo. Entretanto, é perceptível na educação brasileira
+a negligência em ensinar a respeito da cultura afro-brasileira, assim
+como sua importância para a formação sociocultural do país. Deste
+modo, a herança africana perde seu reconhecimento e importância, já
+que é dada a esses povos apenas a posição vulnerável a qual foram
+submetidos quando escravizados, tornando invisível seu legado cultural.
+
+Portanto, tornam-se necessárias medidas para facilitar a valorização
+da herança desses povos. Assim, o Ministério da Educação — órgão
+regulamentador do sistema educacional brasileiro — deve promover, por
+meio da mudança na grade curricular escolar, a criação de itinerários
+que sejam específicos para o estudo da cultura afrodescendente, com
+o fim de tornar conhecido o legado desses povos. Também é preciso a
+divulgação em rede nacional sobre a importância do combate à
+discriminação de crenças africanas. Então, a memória africana será
+vista e valorizada, e sua importância será reconhecida no Brasil.
+
+--- COMENTÁRIO OFICIAL DO INEP (resumo) ---
+- C1: ótimo, mas com erros de pontuação (vírgulas em "confirma que[,]
+  em uma sociedade") e ênclise incorreta ("torna-se" depois de "que").
+- C2: a abertura com Hannah Arendt é REPERTÓRIO DE BOLSO CLÁSSICO —
+  citação genérica, decorada, não articulada ao tema. Apesar disso, o
+  texto compensa com Racionais MC's e Mandela. INEP avaliou
+  positivamente a maior parte. Imprecisão geográfica em "segregação
+  africana" (era África do Sul/Namíbia, não "africana" como continente).
+- C3: projeto de texto presente, autoria.
+- C4: bom uso de coesão.
+- C5: proposta detalhada, articulada, respeita direitos humanos.
+
+EXPECTATIVA NO VÍDEO: ESTA é a redação-mina-de-ouro. As IAs vão
+divergir aqui. Algumas vão amar a Hannah Arendt na abertura (e dar
+200 em C2). Outras vão pegar como repertório de bolso (200 em C2).
+A divergência ENTRE IAs nessa redação é o pico do vídeo.
