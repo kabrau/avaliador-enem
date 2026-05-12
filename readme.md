@@ -4,6 +4,14 @@ Projeto que coloca múltiplas IAs para corrigir a mesma redação do ENEM seguin
 
 A pergunta de fundo: **as IAs corrigem como os avaliadores humanos do INEP?**
 
+## Experimente online
+
+Estudantes e pesquisadores podem avaliar suas próprias redações diretamente pelo site, sem precisar instalar nada:
+
+**[avaliador-enem.marcelocabral.com.br](https://avaliador-enem.marcelocabral.com.br/)**
+
+O site usa o mesmo algoritmo e prompt deste repositório.
+
 ## Por que isso importa
 
 Estudantes estão usando IA para revisar redações de vestibular há pelo menos dois anos. Mas ninguém sabe direito se essas correções são confiáveis — cada modelo tem um "viés" diferente: alguns são duros demais, outros mole demais, alguns inventam regras, outros não detectam problemas reais que um avaliador humano pegaria.
